@@ -23,8 +23,10 @@ browsers, carried over to devices.
 | [mobium-rag](https://github.com/mobiumdev/mobium-rag) | Question answering over Mobium's docs, and an evaluation whose every metric, the LLM judge included, passes its own controls |
 | [mobiumdev.github.io](https://github.com/mobiumdev/mobiumdev.github.io) | The documentation site, [mobiumdev.github.io](https://mobiumdev.github.io/) |
 
-Mobium is open source under the Apache License 2.0 and has no tagged release yet;
-install it with `go install github.com/mobiumdev/mobium/cmd/mobium@latest`.
+Mobium is open source under the Apache License 2.0. Its first release is
+[v0.1.0](https://github.com/mobiumdev/mobium/releases/tag/v0.1.0), with
+prebuilt binaries for macOS, Linux and Windows; the clients install with
+`pip install mobium` and `npm install mobium`.
 
 [Documentation](https://mobiumdev.github.io/) ·
 [Contributing](https://github.com/mobiumdev/.github/blob/main/CONTRIBUTING.md) ·
