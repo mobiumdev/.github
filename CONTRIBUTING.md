@@ -18,7 +18,6 @@ have no contributing guide of their own.
 - **Verified, not reasoned about.** Say how you checked it: the device and its
   system, and what you ran. A change to how something behaves on a device is
   checked on a device or a simulator, never only in a test fixture.
-- **American spelling**, in code, comments, docs and commit messages.
 - **No private data.** Screenshots and logs from a real device carry names,
   accounts and locations. Take them out before they go into an issue, a pull
   request or a commit.
