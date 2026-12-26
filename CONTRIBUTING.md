@@ -40,9 +40,9 @@ something that can go wrong when a tool drives an app.
   `docs/checks/` that drives it. A screen no check drives proves nothing.
 - **Test IDs are an interface.** Mobium's checks find elements by them;
   renaming one breaks a check in the other repository. Add, do not rename.
-- **There is no CI.** A change is checked by building it and running the
-  checks that drive the screens it touches, on Android and iOS, and saying
-  which ran on which device.
+- **CI builds; it drives nothing.** It type-checks and builds every app. Run
+  the checks that drive the screens a change touches, on Android and iOS, and
+  say which ran on which device.
 - Keep each WebView inspectable (`webviewDebuggingEnabled`). Without it an iOS
   WebView is invisible to any debugger, which is the reason the app exists.
 
@@ -59,7 +59,9 @@ twice, in SwiftUI and Jetpack Compose, with a switch of deliberate bugs.
 - **A new bug needs a test that catches it.** The bug matrix
   (`tests/matrix.sh`, scored by `tests/score.py`) must still catch every bug,
   and with none on, every test must pass.
-- **There is no CI.** Say which checks ran on which device.
+- **CI builds the phone and TV apps, runs Android's unit tests, and drives
+  nothing.** Run iOS's unit tests yourself, and say which checks ran on which
+  device.
 
 ## morpho-match
 
@@ -72,7 +74,8 @@ level played by dragging, and a two-player duo with its own Go server.
   `tests/matrix.sh` for the app, `tests-duo/duo-matrix.sh` for the server.
 - **The sort level drops a card where its drag carried it**, on purpose:
   it is the case a device that magnifies drags fails.
-- **There is no CI.** Say which checks ran on which device.
+- **CI builds and unit-tests the app and the server; it drives nothing.** Say
+  which checks ran on which device.
 
 ## mobium-evals and mobium-rag
 
@@ -93,8 +96,9 @@ has been shown it can come back the other way.
   mobium-rag's `data/golden.jsonl` only through `review/apply.py`, and a new
   corpus pin is reviewed like code.
 - `uv run pytest -q` runs each one's tests; mobium-rag's CI also runs the
-  retrieval gate (`make ci`). mobium-evals has no CI: runs need an
-  emulator and a model, so say which ran.
+  retrieval gate (`make ci`). mobium-evals' CI runs the controls weekly,
+  on an emulator and a simulator, with no model and without `pytest`: run that
+  yourself, and say which agent runs you made.
 
 ## mobium-roundtrip
 
